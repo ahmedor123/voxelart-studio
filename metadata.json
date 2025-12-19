@@ -1,0 +1,5 @@
+{
+  "name": "VoxelArt Studio",
+  "description": "A powerful pixel art editor that transforms your 2D creations into interactive 3D voxel masterpieces using React and Three.js.",
+  "requestFramePermissions": []
+}
